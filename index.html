@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LED sign</title>
+<meta name="description" content="A home-made LED sign that shows its owner's own YouTube numbers.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1f;--soft:#5d5d66;--line:#e2e2e8;--link:#b3141c}
+@media(prefers-color-scheme:dark){:root{--bg:#121214;--fg:#ececf0;--soft:#a5a5b0;--line:#2c2c33;--link:#ff7a7a}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:32px;line-height:1.2;margin:0 0 12px}h2{font-size:20px;margin:36px 0 8px}
+p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin:4px 0}a{color:var(--link)}
+.soft{color:var(--soft)}footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<h1>LED sign</h1>
+<p>LED sign is a hobby project: a home-made LED display that hangs on a wall and shows useful things, such as the time, the weather and its owner's own YouTube channel numbers.</p>
+<h2>Why it uses Google sign-in</h2>
+<p>The owner signs in with Google once, so the sign can read the numbers of their own YouTube channel:</p>
+<ul>
+<li>channel name, subscribers, total views and number of videos</li>
+<li>titles, views, likes and comment counts of the newest videos</li>
+<li>daily views, watch time and new subscribers from YouTube Analytics</li>
+</ul>
+<p>It can only read. It cannot upload, change or delete anything.</p>
+<h2>Who it is for</h2>
+<p>It is made for one person and one sign. It is not a service, and there is nothing to sign up for.</p>
+<footer><a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
